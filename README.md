@@ -39,6 +39,7 @@
 - [Librosa](https://librosa.org/) - A Python library for analyzing and processing audio signals.
 - [SuperCollider](https://supercollider.github.io/) - A platform for audio synthesis and algorithmic composition.
 - [PortAudio](http://www.portaudio.com/) - A free, cross-platform, open-source library for real-time audio input and output.
+- [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber) - An open-source Windows desktop app that transcribes audio and video into text and SRT subtitles offline.
 
 ## Multimedia Libraries
 
